@@ -98,7 +98,7 @@ vibe-canvas/
 
 ## 🛠️ Built With
 
-- HTML5 Canvas
+- Github Copilot, Visual Studio Code, HTML5 Canvas
 - Vanilla JavaScript (no frameworks)
 - CSS3 (glassmorphism UI)
 - Optional: LLM API integration (Anthropic Claude / OpenAI / Ollama) for dynamic mood interpretation
