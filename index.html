@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vibe Canvas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fullscreen canvas where the generative art is drawn -->
+  <canvas id="vibe-canvas"></canvas>
+
+  <!-- Overlay UI -->
+  <div class="ui-overlay">
+    <h1 class="title">Vibe Canvas</h1>
+    <p class="subtitle">Type a word or emotion. Watch it come alive.</p>
+
+    <form id="vibe-form" class="vibe-form">
+      <input
+        type="text"
+        id="vibe-input"
+        class="vibe-input"
+        placeholder="e.g. chaos, serenity, joy, melancholy..."
+        autocomplete="off"
+      />
+      <button type="submit" class="vibe-button">Generate</button>
+    </form>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <!-- FPS counter (toggle via DEBUG flag in script.js) -->
+  <div id="fps-counter" class="fps-counter"></div>
+
+  <script src="particle.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
